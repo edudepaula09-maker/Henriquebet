@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>ZueiraBet</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+.container {
+    margin: 40px auto;
+    width: 80%;
+}
+.card {
+    background: #1e1e1e;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ff88;
+}
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.sim { background-color: #00aa55; color: white; }
+.nao { background-color: #aa0000; color: white; }
+</style>
+</head>
+<body>
+
+<h1>💸 ZueiraBet 💸</h1>
+<p>Aposte seu dinheiro imaginário com responsabilidade duvidosa</p>
+
+<div class="container">
+
+<div class="card">
+<h2>Henrique fica após vencer a experiência?</h2>
+<button class="sim">Sim - 3,90</button>
+<button class="nao">Não - 1,35</button>
+</div>
+
+<div class="card">
+<h2>Henrique faz gol no racha sábado?</h2>
+<button class="sim">Sim - 15,00</button>
+<button class="nao">Não - 1,01</button>
+</div>
+
+</div>
+
+</body>
+</html>
